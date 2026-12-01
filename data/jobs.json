@@ -1,5 +1,125 @@
 {
-  "updated_at": null,
-  "sources": [],
-  "jobs": []
+  "updated_at": "2026-12-01T05:55:49.493640+00:00",
+  "sources": [
+    {
+      "name": "ReliefWeb Jobs",
+      "status": "ok",
+      "matches": 9
+    },
+    {
+      "name": "UN Careers",
+      "status": "unavailable",
+      "error": "syntax error: line 1, column 0"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "ed29218ec3607027a3",
+      "title": "Caseworker",
+      "url": "https://reliefweb.int/job/4239160/caseworker",
+      "organization": "International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis",
+      "country": "",
+      "closing_date": "31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis",
+      "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. This position is open to candidates with existing work authorization in the location where the position is advertised. J",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "37c0b05358c21c2ad3",
+      "title": "CONSORTIUM COORDINATOR - YEMEN",
+      "url": "https://reliefweb.int/job/4240566/consortium-coordinator-yemen",
+      "organization": "Action contre la Faim France Closing date: 30 Dec 2026 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde",
+      "country": "",
+      "closing_date": "30 Dec 2026 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde",
+      "summary": "Country: Yemen Organization: Action contre la Faim France Closing date: 30 Dec 2026 About : Action contre la Faim Créée en 1979, Action contre la Faim est une organisation non gouvernementale internationale qui lutte contre la faim dans le monde. Sa charte des principes humanitaires - indépendance, neutralité, non-discrimination, accès libre et direct aux victimes, professionnalisme, transparence - fonde son identité",
+      "category": "Learning",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "f211f9beee4f2c4e8d",
+      "title": "Coordonnateur(trice) Adjoint(e) Programmes",
+      "url": "https://reliefweb.int/job/4240562/coordonnateurtrice-adjointe-programmes",
+      "organization": "Jesuit Refugee Service Closing date: 20 Dec 2026 Lieu d’affectation : Abéché, avec des missions régulières dans les bases terrain (environ 30 % du temps) Rattachement hiérarchique : Coordonnateur National Programmes Date de prise de poste : janvier 2026 Durée de l’engagement : 1 an, renouvelable sous réserve de la disponibilité des financements et d’une performance satisfaisante À propos du JRS Le Service Jésuite des Réfugiés (JRS) est une organisation catholique internationale et une œuvre de la Compagnie de Jésus",
+      "country": "",
+      "closing_date": "20 Dec 2026 Lieu d’affectation : Abéché, avec des missions régulières dans les bases terrain (environ 30 % du temps) Rattachement hiérarchique : Coordonnateur National Programmes Date de prise de poste : janvier 2026 Durée de l’engagement : 1 an, renouvelable sous réserve de la disponibilité des financements et d’une performance satisfaisante À propos du JRS Le Service Jésuite des Réfugiés (JRS) est une organisation catholique internationale et une œuvre de la Compagnie de Jésus",
+      "summary": "Country: Chad Organization: Jesuit Refugee Service Closing date: 20 Dec 2026 Lieu d’affectation : Abéché, avec des missions régulières dans les bases terrain (environ 30 % du temps) Rattachement hiérarchique : Coordonnateur National Programmes Date de prise de poste : janvier 2026 Durée de l’engagement : 1 an, renouvelable sous réserve de la disponibilité des financements et d’une performance satisfaisante À propos d",
+      "category": "Monitoring & Evaluation",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "af657a14f6107e3a01",
+      "title": "Cost Research Advisor",
+      "url": "https://reliefweb.int/job/4240576/cost-research-advisor",
+      "organization": "International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis",
+      "country": "",
+      "closing_date": "31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis",
+      "summary": "Countries: Kenya, United Kingdom of Great Britain and Northern Ireland, United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates based in countries where IRC operates who have the right to work in their location. Successful candidates will be hired on a local employment contr",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "1b138013887d776e32",
+      "title": "ITT FY27-0230 Background Screening and Digital Right to Work",
+      "url": "https://reliefweb.int/job/4240575/itt-fy27-0230-background-screening-and-digital-right-work",
+      "organization": "Plan International Closing date: 18 Jan 2027 Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls",
+      "country": "",
+      "closing_date": "18 Jan 2027 Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls",
+      "summary": "Organization: Plan International Closing date: 18 Jan 2027 Plan International is an independent development and humanitarian organisation that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, su",
+      "category": "Monitoring & Evaluation",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "418755d3eba530aff7",
+      "title": "Resource mobilizer",
+      "url": "https://reliefweb.int/job/4240201/resource-mobilizer",
+      "organization": "International Transformation Foundation Closing date: 14 Dec 2026 International Transformation Foundation (ITF) is a youth led non-profit organization providing youth educational and self development programs encompassing leadership and entrepreneurship to harness creativity for Youth system that provide jobs; offering security, opportunities to grow, and contribute to the development of our communities",
+      "country": "",
+      "closing_date": "14 Dec 2026 International Transformation Foundation (ITF) is a youth led non-profit organization providing youth educational and self development programs encompassing leadership and entrepreneurship to harness creativity for Youth system that provide jobs; offering security, opportunities to grow, and contribute to the development of our communities",
+      "summary": "Country: Kenya Organization: International Transformation Foundation Closing date: 14 Dec 2026 International Transformation Foundation (ITF) is a youth led non-profit organization providing youth educational and self development programs encompassing leadership and entrepreneurship to harness creativity for Youth system that provide jobs; offering security, opportunities to grow, and contribute to the development of ",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "00081f4d53a23f446f",
+      "title": "Senior Education Officer",
+      "url": "https://reliefweb.int/job/4240577/senior-education-officer",
+      "organization": "International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis",
+      "country": "",
+      "closing_date": "31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis",
+      "summary": "Country: Poland Organization: International Rescue Committee Closing date: 31 Jan 2027 Application deadline: Applications are accepted on an ongoing basis. This position is open to candidates based in countries where IRC operates who have the right to work in their location. Successful candidates will be hired on a local employment contract and according to local salary scale. JOB OVERVIEW: The Senior Education Offic",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "81feae67d53dc05fb5",
+      "title": "Senior Information Management Officer Pays Côtiers (H / F)",
+      "url": "https://reliefweb.int/job/4240544/senior-information-management-officer-pays-cotiers-h-f",
+      "organization": "Humanity &amp; Inclusion Closing date: 10 Dec 2026 Vous êtes expérimenté(e) en gestion de l’information et souhaitez mettre votre expertise au service de la qualité des programmes humanitaires ? Vous maîtrisez les systèmes de gestion des données, la visualisation et les outils cartographiques ? Rejoignez Humanité &amp; Inclusion pour contribuer au pilotage opérationnel et à l’amélioration de ses interventions au Bénin, au Sénégal et au Togo",
+      "country": "",
+      "closing_date": "10 Dec 2026 Vous êtes expérimenté(e) en gestion de l’information et souhaitez mettre votre expertise au service de la qualité des programmes humanitaires ? Vous maîtrisez les systèmes de gestion des données, la visualisation et les outils cartographiques ? Rejoignez Humanité &amp; Inclusion pour contribuer au pilotage opérationnel et à l’amélioration de ses interventions au Bénin, au Sénégal et au Togo",
+      "summary": "Countries: Benin, Senegal, Togo Organization: Humanity &amp; Inclusion Closing date: 10 Dec 2026 Vous êtes expérimenté(e) en gestion de l’information et souhaitez mettre votre expertise au service de la qualité des programmes humanitaires ? Vous maîtrisez les systèmes de gestion des données, la visualisation et les outils cartographiques ? Rejoignez Humanité &amp; Inclusion pour contribuer au pilotage opérationnel et",
+      "category": "Research & Data",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "f649092c157a84d6c2",
+      "title": "Survivors of Torture Caseworker",
+      "url": "https://reliefweb.int/job/4238763/survivors-torture-caseworker",
+      "organization": "International Rescue Committee Closing date: 31 Jan 2027 This position is open to candidates with existing work authorization in the location where the position is advertised",
+      "country": "",
+      "closing_date": "31 Jan 2027 This position is open to candidates with existing work authorization in the location where the position is advertised",
+      "summary": "Country: United States of America Organization: International Rescue Committee Closing date: 31 Jan 2027 This position is open to candidates with existing work authorization in the location where the position is advertised. This position is represented by the OPEIU union and subject to the terms and conditions of a collective bargaining agreement. The International Rescue Committee (IRC) responds to the world's worst",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    }
+  ]
 }
