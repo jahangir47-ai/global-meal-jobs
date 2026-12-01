@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T14:16:12.714553+00:00",
+  "updated_at": "2026-12-01T14:57:40.074835+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
-      "status": "ok",
-      "matches": 0
+      "status": "unavailable",
+      "error": "no element found: line 1, column 0"
     },
     {
       "name": "UN Careers",
