@@ -1,5 +1,16 @@
 {
-  "updated_at": null,
-  "sources": [],
+  "updated_at": "2026-12-01T08:42:44.562399+00:00",
+  "sources": [
+    {
+      "name": "ReliefWeb Jobs",
+      "status": "ok",
+      "matches": 0
+    },
+    {
+      "name": "UN Careers",
+      "status": "unavailable",
+      "error": "syntax error: line 1, column 0"
+    }
+  ],
   "jobs": []
 }
