@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T06:05:59.704699+00:00",
+  "updated_at": "2026-12-01T08:35:28.935205+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 9
+      "matches": 10
     },
     {
       "name": "UN Careers",
@@ -106,6 +106,18 @@
       "closing_date": "10 Dec 2026 Vous êtes expérimenté(e) en gestion de l’information et souhaitez mettre votre expertise au service de la qualité des programmes humanitaires ? Vous maîtrisez les systèmes de gestion des données, la visualisation et les outils cartographiques ? Rejoignez Humanité &amp; Inclusion pour contribuer au pilotage opérationnel et à l’amélioration de ses interventions au Bénin, au Sénégal et au Togo",
       "summary": "Countries: Benin, Senegal, Togo Organization: Humanity &amp; Inclusion Closing date: 10 Dec 2026 Vous êtes expérimenté(e) en gestion de l’information et souhaitez mettre votre expertise au service de la qualité des programmes humanitaires ? Vous maîtrisez les systèmes de gestion des données, la visualisation et les outils cartographiques ? Rejoignez Humanité &amp; Inclusion pour contribuer au pilotage opérationnel et",
       "category": "Research & Data",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "b4a8d7aab6961fdb3b",
+      "title": "Senior Investigator",
+      "url": "https://reliefweb.int/job/4240626/senior-investigator",
+      "organization": "DT Global Closing date: 18 Dec 2026 Job Brief Open to applicants based in Australia",
+      "country": "",
+      "closing_date": "18 Dec 2026 Job Brief Open to applicants based in Australia",
+      "summary": "Country: Australia Organization: DT Global Closing date: 18 Dec 2026 Job Brief Open to applicants based in Australia. Ability to travel internationally at short notice. About DT Global Asia Pacific At DT Global Asia Pacific, we aim to positively impact people’s lives through delivery excellence. As a leading implementing partner across Asia and the Pacific, we co-create locally led solutions in partnership with gover",
+      "category": "Monitoring & Evaluation",
       "work_type": "",
       "source": "ReliefWeb Jobs"
     },
