@@ -1,0 +1,31 @@
+{
+  "keywords": [
+    "MEAL",
+    "Monitoring and Evaluation",
+    "Monitoring, Evaluation, Accountability and Learning",
+    "M&E",
+    "MEL",
+    "MEAL Officer",
+    "Accountability Officer",
+    "Learning Officer",
+    "Programme Quality",
+    "Evaluation Specialist",
+    "Monitoring Officer",
+    "Research and Learning",
+    "Evaluation",
+    "Data Management"
+  ],
+  "feeds": [
+    {
+      "name": "ReliefWeb Jobs",
+      "url": "https://reliefweb.int/jobs/rss.xml",
+      "type": "rss"
+    },
+    {
+      "name": "UN Careers",
+      "url": "https://careers.un.org/jobfeed?isPage=true",
+      "type": "rss"
+    }
+  ],
+  "notes": "Configure only feeds whose terms permit automated collection. ReliefWeb API is supported when RELIEFWEB_APPNAME secret is approved and configured."
+}
