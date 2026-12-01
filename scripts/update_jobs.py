@@ -21,15 +21,15 @@ def collect(feed):
    z=x.find("{*}link")
    if z is not None: link=z.attrib.get("href","")
   desc=val(x,"description") or val(x,"{*}summary") or val(x,"{*}content")
-  desc=re.sub(r"<[^>]+>"," ",desc);desc=re.sub(r"\\s+"," ",desc).strip()
+  desc=re.sub(r"<[^>]+>"," ",desc);desc=re.sub(r"\s+"," ",desc).strip()
   hay=(title+" "+desc).lower()
   if not link or not any(k in hay for k in KEYS): continue
   country="Bangladesh" if "bangladesh" in hay else ""
   org=""
-  m=re.search(r"(?:Organization|Employer)\\s*:\\s*([^|.]+)",desc,re.I)
+  m=re.search(r"(?:Organization|Employer)\s*:\s*([^|.]+)",desc,re.I)
   if m: org=m.group(1).strip()
   closing=""
-  m=re.search(r"Closing date\\s*:\\s*([^|.]+)",desc,re.I)
+  m=re.search(r"Closing date\s*:\s*([^|.]+)",desc,re.I)
   if m: closing=m.group(1).strip()
   category="Monitoring & Evaluation"
   if any(k in hay for k in ["accountability","feedback mechanism","complaint"]): category="Accountability"
