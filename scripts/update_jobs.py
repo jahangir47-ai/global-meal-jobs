@@ -10,25 +10,25 @@ CFG = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
 # Strict relevance rules: broad words such as "learning", "research",
 # "accountability" or "data" alone must never qualify a vacancy.
 STRONG_TITLE = re.compile(
-    r"\\b(meal|mel|m\\s*&\\s*e|monitoring\\s*(?:,|&|and)?\\s*evaluation|"
-    r"evaluation\\s*(?:,|&|and)?\\s*learning|"
-    r"monitoring.{0,35}evaluation|evaluation.{0,35}monitoring)\\b", re.I)
+    r"\b(meal|mel|m\s*&\s*e|monitoring\s*(?:,|&|and)?\s*evaluation|"
+    r"evaluation\s*(?:,|&|and)?\s*learning|"
+    r"monitoring.{0,35}evaluation|evaluation.{0,35}monitoring)\b", re.I)
 ROLE_TITLE = re.compile(
-    r"\\b(meal|m\\s*&\\s*e|mel|monitoring and evaluation|"
+    r"\b(meal|m\s*&\s*e|mel|monitoring and evaluation|"
     r"monitoring & evaluation|evaluation|accountability|learning|"
-    r"programme quality|program quality|information management)\\b", re.I)
+    r"programme quality|program quality|information management)\b", re.I)
 BODY_PHRASES = [
-    re.compile(r"\\bmonitoring\\s*(?:,|&|and)?\\s*evaluation\\b", re.I),
-    re.compile(r"\\bmonitoring,? evaluation,? accountability and learning\\b", re.I),
-    re.compile(r"\\bMEAL\\b", re.I),
-    re.compile(r"\\bM\\s*&\\s*E\\b", re.I),
-    re.compile(r"\\bMEL\\b", re.I),
+    re.compile(r"\bmonitoring\s*(?:,|&|and)?\s*evaluation\b", re.I),
+    re.compile(r"\bmonitoring,? evaluation,? accountability and learning\b", re.I),
+    re.compile(r"\bMEAL\b", re.I),
+    re.compile(r"\bM\s*&\s*E\b", re.I),
+    re.compile(r"\bMEL\b", re.I),
 ]
 FUNCTION_TERMS = re.compile(
-    r"\\b(indicator framework|logframe|logical framework|theory of change|"
+    r"\b(indicator framework|logframe|logical framework|theory of change|"
     r"baseline|endline|midline|evaluation design|data quality assessment|"
     r"accountability mechanism|community feedback|complaints response|"
-    r"monitoring plan|evaluation plan|programme monitoring)\\b", re.I)
+    r"monitoring plan|evaluation plan|programme monitoring)\b", re.I)
 
 def node_text(node, names):
     for name in names:
@@ -40,7 +40,7 @@ def node_text(node, names):
 
 def clean(value):
     value = html.unescape(re.sub(r"<[^>]+>", " ", value or ""))
-    return re.sub(r"\\s+", " ", value).strip()
+    return re.sub(r"\s+", " ", value).strip()
 
 def relevant(title, description):
     # A specific MEAL/M&E role title is sufficient.
@@ -57,18 +57,18 @@ def relevant(title, description):
 
 def classify(title, description):
     hay = (title + " " + description).lower()
-    if re.search(r"\\b(accountability|community feedback|complaints response)\\b", hay):
+    if re.search(r"\b(accountability|community feedback|complaints response)\b", hay):
         return "Accountability"
-    if re.search(r"\\b(learning officer|learning advisor|learning specialist|adaptive learning)\\b", hay):
+    if re.search(r"\b(learning officer|learning advisor|learning specialist|adaptive learning)\b", hay):
         return "Learning"
-    if re.search(r"\\b(research and evaluation|evaluation research|data quality|information management)\\b", hay):
+    if re.search(r"\b(research and evaluation|evaluation research|data quality|information management)\b", hay):
         return "Research & Data"
-    if re.search(r"\\b(programme quality|program quality)\\b", hay):
+    if re.search(r"\b(programme quality|program quality)\b", hay):
         return "Programme Quality"
     return "Monitoring & Evaluation"
 
 def extract_field(description, label):
-    match = re.search(r"(?:^|\\s)" + re.escape(label) + r"\\s*:\\s*([^|.]+)", description, re.I)
+    match = re.search(r"(?:^|\s)" + re.escape(label) + r"\s*:\s*([^|.]+)", description, re.I)
     return match.group(1).strip() if match else ""
 
 def collect(feed):
