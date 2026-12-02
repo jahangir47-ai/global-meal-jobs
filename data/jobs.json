@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T20:11:16.249904+00:00",
+  "updated_at": "2026-12-02T02:20:50.669264+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -12,5 +12,18 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "id": "5615632c0fbe5a09c2",
+      "title": "Zambia MEL Officer [Fixed-Term]",
+      "url": "https://reliefweb.int/job/4240812/zambia-mel-officer-fixed-term",
+      "organization": "One Acre Fund Closing date: 7 Dec 2026 About One Acre Fund Founded in 2006, One Acre Fund equips 5",
+      "country": "Zambia Organization: One Acre Fund Closing date: 7 Dec 2026 About One Acre Fund Founded in 2006, One Acre Fund equips 5",
+      "closing_date": "7 Dec 2026 About One Acre Fund Founded in 2006, One Acre Fund equips 5",
+      "summary": "Country: Zambia Organization: One Acre Fund Closing date: 7 Dec 2026 About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural serv",
+      "category": "Research & Data",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    }
+  ]
 }
