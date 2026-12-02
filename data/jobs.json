@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T08:35:42.520656+00:00",
+  "updated_at": "2026-12-02T14:22:05.636958+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "name": "UN Careers",
@@ -14,14 +14,26 @@
   ],
   "jobs": [
     {
-      "id": "5615632c0fbe5a09c2",
-      "title": "Zambia MEL Officer [Fixed-Term]",
-      "url": "https://reliefweb.int/job/4240812/zambia-mel-officer-fixed-term",
-      "organization": "One Acre Fund Closing date: 7 Dec 2026 About One Acre Fund Founded in 2006, One Acre Fund equips 5",
-      "country": "Zambia Organization: One Acre Fund Closing date: 7 Dec 2026 About One Acre Fund Founded in 2006, One Acre Fund equips 5",
-      "closing_date": "7 Dec 2026 About One Acre Fund Founded in 2006, One Acre Fund equips 5",
-      "summary": "Country: Zambia Organization: One Acre Fund Closing date: 7 Dec 2026 About One Acre Fund Founded in 2006, One Acre Fund equips 5.5 million smallholder farmers to make their farms more productive. Across nine countries that together are home to two-thirds of Africa's farmers, we provide high-quality farm supplies, tree seedlings, accessible credit, modern agronomic training, and a wide range of other agricultural serv",
-      "category": "Research & Data",
+      "id": "2d8db7c390ab6b4902",
+      "title": "Evaluation Consultant - WHO LTA – Inclusion & Ethics",
+      "url": "https://reliefweb.int/job/4240945/evaluation-consultant-who-lta-inclusion-ethics",
+      "organization": "SoCha LLC Closing date: 25 Dec 2026 Gender, Disability Inclusion and Ethics Specialists – WHO Evaluation Roster Contract type: Short-term technical assistance (STTA), on-call roster Location: Home-based, with travel as assignments require Expected start: 2027, subject to contract award Background The WHO Evaluation Office is setting up long-term agreements with selected firms to carry out independent evaluations for WHO headquarters, regional offices and country offices",
+      "country": "",
+      "closing_date": "25 Dec 2026 Gender, Disability Inclusion and Ethics Specialists – WHO Evaluation Roster Contract type: Short-term technical assistance (STTA), on-call roster Location: Home-based, with travel as assignments require Expected start: 2027, subject to contract award Background The WHO Evaluation Office is setting up long-term agreements with selected firms to carry out independent evaluations for WHO headquarters, regional offices and country offices",
+      "summary": "Organization: SoCha LLC Closing date: 25 Dec 2026 Gender, Disability Inclusion and Ethics Specialists – WHO Evaluation Roster Contract type: Short-term technical assistance (STTA), on-call roster Location: Home-based, with travel as assignments require Expected start: 2027, subject to contract award Background The WHO Evaluation Office is setting up long-term agreements with selected firms to carry out independent ev",
+      "category": "Monitoring & Evaluation",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "5c016444f0e28ceea3",
+      "title": "Evaluation Team Leaders and Senior QA Reviewer",
+      "url": "https://reliefweb.int/job/4240947/evaluation-team-leaders-and-senior-qa-reviewer",
+      "organization": "SoCha LLC Closing date: 25 Dec 2026 Contract type: Short-term technical assistance (STTA), on-call roster Location: Home-based, with travel as assignments require Expected start: 2027, subject to contract award Background The WHO Evaluation Office is setting up long-term agreements with selected firms to carry out independent evaluations for WHO headquarters, regional offices and country offices",
+      "country": "",
+      "closing_date": "25 Dec 2026 Contract type: Short-term technical assistance (STTA), on-call roster Location: Home-based, with travel as assignments require Expected start: 2027, subject to contract award Background The WHO Evaluation Office is setting up long-term agreements with selected firms to carry out independent evaluations for WHO headquarters, regional offices and country offices",
+      "summary": "Organization: SoCha LLC Closing date: 25 Dec 2026 Contract type: Short-term technical assistance (STTA), on-call roster Location: Home-based, with travel as assignments require Expected start: 2027, subject to contract award Background The WHO Evaluation Office is setting up long-term agreements with selected firms to carry out independent evaluations for WHO headquarters, regional offices and country offices. SoCha ",
+      "category": "Monitoring & Evaluation",
       "work_type": "",
       "source": "ReliefWeb Jobs"
     }
