@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T08:42:00.840835+00:00",
+  "updated_at": "2026-12-03T14:24:48.892061+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 3
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -14,37 +14,13 @@
   ],
   "jobs": [
     {
-      "id": "4ff4cbbddd717f03da",
-      "title": "CONSORTIUM PROJECT COORDINATOR",
-      "url": "https://reliefweb.int/job/4240956/consortium-project-coordinator",
-      "organization": "Refugee Consortium of Kenya Closing date: 31 Dec 2026 JOB ADVERTISEMENT CONSORTIUM PROJECT COORDINATOR (CONTIGENT UPON FUNDING) Host organization: Refugee Consortium of Kenya (RCK) Duration: Three years (2027–2029) Level of effort: 100% dedicated to the consortium (no concurrent external practice or assignments) Duty station: Nairobi, with regular travel to Dadaab, Kakuma/Kalobeyei, Garissa, Mombasa, Nakuru and Eldoret Reports to: RCK Executive Director 1",
-      "country": "Kenya Organization: Refugee Consortium of Kenya Closing date: 31 Dec 2026 JOB ADVERTISEMENT CONSORTIUM PROJECT COORDINATOR (CONTIGENT UPON FUNDING) Host organization: Refugee Consortium of Kenya (RCK) Duration: Three years (2027–2029) Level of effort: 100% dedicated to the consortium (no concurrent external practice or assignments) Duty station: Nairobi, with regular travel to Dadaab, Kakuma/Kalobeyei, Garissa, Mombasa, Nakuru and Eldoret Reports to: RCK Executive Director 1",
-      "closing_date": "31 Dec 2026 JOB ADVERTISEMENT CONSORTIUM PROJECT COORDINATOR (CONTIGENT UPON FUNDING) Host organization: Refugee Consortium of Kenya (RCK) Duration: Three years (2027–2029) Level of effort: 100% dedicated to the consortium (no concurrent external practice or assignments) Duty station: Nairobi, with regular travel to Dadaab, Kakuma/Kalobeyei, Garissa, Mombasa, Nakuru and Eldoret Reports to: RCK Executive Director 1",
-      "summary": "Country: Kenya Organization: Refugee Consortium of Kenya Closing date: 31 Dec 2026 JOB ADVERTISEMENT CONSORTIUM PROJECT COORDINATOR (CONTIGENT UPON FUNDING) Host organization: Refugee Consortium of Kenya (RCK) Duration: Three years (2027–2029) Level of effort: 100% dedicated to the consortium (no concurrent external practice or assignments) Duty station: Nairobi, with regular travel to Dadaab, Kakuma/Kalobeyei, Garis",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
-    {
-      "id": "19d2f06ac4ba89d0fe",
-      "title": "MEAL Manager",
-      "url": "https://reliefweb.int/job/4240982/meal-manager",
-      "organization": "INTERSOS Closing date: 7 Dec 2026 JOB PURPOSE The MEAL Manager is responsible for supporting the MEAL Coordinator, Programme Coordinator and Head of Mission on the management and implementation of MEAL processes, activities and tools throughout the project cycle and as per the MEAL plans, in order to guarantee the quality and relevance of the intervention",
-      "country": "Nigeria Organization: INTERSOS Closing date: 7 Dec 2026 JOB PURPOSE The MEAL Manager is responsible for supporting the MEAL Coordinator, Programme Coordinator and Head of Mission on the management and implementation of MEAL processes, activities and tools throughout the project cycle and as per the MEAL plans, in order to guarantee the quality and relevance of the intervention",
-      "closing_date": "7 Dec 2026 JOB PURPOSE The MEAL Manager is responsible for supporting the MEAL Coordinator, Programme Coordinator and Head of Mission on the management and implementation of MEAL processes, activities and tools throughout the project cycle and as per the MEAL plans, in order to guarantee the quality and relevance of the intervention",
-      "summary": "Country: Nigeria Organization: INTERSOS Closing date: 7 Dec 2026 JOB PURPOSE The MEAL Manager is responsible for supporting the MEAL Coordinator, Programme Coordinator and Head of Mission on the management and implementation of MEAL processes, activities and tools throughout the project cycle and as per the MEAL plans, in order to guarantee the quality and relevance of the intervention. Work closely with the MEAL Coo",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
-    {
-      "id": "451ced0f34ffbde46e",
-      "title": "MEAL Officer",
-      "url": "https://reliefweb.int/job/4240984/meal-officer",
-      "organization": "INTERSOS Closing date: 7 Dec 2026 JOB PURPOSE Under the technical supervision of the MEAL Manager and according to the organizational standards, The MEAL Officer is responsible for developing MEAL Framework for each project, guarantee proper data collection and conduct qualitative and quantitative data analysis and reporting , ensuring accountability and efficiency of the established data collection system and of the related findings and results",
-      "country": "Nigeria Organization: INTERSOS Closing date: 7 Dec 2026 JOB PURPOSE Under the technical supervision of the MEAL Manager and according to the organizational standards, The MEAL Officer is responsible for developing MEAL Framework for each project, guarantee proper data collection and conduct qualitative and quantitative data analysis and reporting , ensuring accountability and efficiency of the established data collection system and of the related findings and results",
-      "closing_date": "7 Dec 2026 JOB PURPOSE Under the technical supervision of the MEAL Manager and according to the organizational standards, The MEAL Officer is responsible for developing MEAL Framework for each project, guarantee proper data collection and conduct qualitative and quantitative data analysis and reporting , ensuring accountability and efficiency of the established data collection system and of the related findings and results",
-      "summary": "Country: Nigeria Organization: INTERSOS Closing date: 7 Dec 2026 JOB PURPOSE Under the technical supervision of the MEAL Manager and according to the organizational standards, The MEAL Officer is responsible for developing MEAL Framework for each project, guarantee proper data collection and conduct qualitative and quantitative data analysis and reporting , ensuring accountability and efficiency of the established da",
+      "id": "1f507633fe5571cc25",
+      "title": "MEAL Scale-Up Advisor",
+      "url": "https://reliefweb.int/job/4241155/meal-scale-advisor",
+      "organization": "Project HOPE Closing date: 31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services",
+      "country": "occupied Palestinian territory Organization: Project HOPE Closing date: 31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services",
+      "closing_date": "31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services",
+      "summary": "Country: occupied Palestinian territory Organization: Project HOPE Closing date: 31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services. Code of conduct All personnel are expected to act with respect, integrity, accountability and transparency; pr",
       "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
