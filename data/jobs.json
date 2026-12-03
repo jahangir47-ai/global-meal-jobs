@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T14:24:48.892061+00:00",
+  "updated_at": "2026-12-03T20:05:56.925979+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "name": "UN Careers",
@@ -21,6 +21,18 @@
       "country": "occupied Palestinian territory Organization: Project HOPE Closing date: 31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services",
       "closing_date": "31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services",
       "summary": "Country: occupied Palestinian territory Organization: Project HOPE Closing date: 31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services. Code of conduct All personnel are expected to act with respect, integrity, accountability and transparency; pr",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "61a5382cdd277f93f2",
+      "title": "Monitoring, Evaluation and Learning (MEL) Framework Development",
+      "url": "https://reliefweb.int/job/4241212/monitoring-evaluation-and-learning-mel-framework-development",
+      "organization": "International Organization for Migration Closing date: 14 Dec 2026 Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration",
+      "country": "United Kingdom of Great Britain and Northern Ireland Organization: International Organization for Migration Closing date: 14 Dec 2026 Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration",
+      "closing_date": "14 Dec 2026 Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration",
+      "summary": "Country: United Kingdom of Great Britain and Northern Ireland Organization: International Organization for Migration Closing date: 14 Dec 2026 Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the bene",
       "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
