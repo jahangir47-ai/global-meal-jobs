@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T20:05:56.925979+00:00",
+  "updated_at": "2026-12-04T02:28:15.752729+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -13,18 +13,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "1f507633fe5571cc25",
-      "title": "MEAL Scale-Up Advisor",
-      "url": "https://reliefweb.int/job/4241155/meal-scale-advisor",
-      "organization": "Project HOPE Closing date: 31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services",
-      "country": "occupied Palestinian territory Organization: Project HOPE Closing date: 31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services",
-      "closing_date": "31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services",
-      "summary": "Country: occupied Palestinian territory Organization: Project HOPE Closing date: 31 Jan 2027 Project HOPE is an international humanitarian and global health organization working with health workers and communities to strengthen health systems, respond to emergencies, and improve access to essential services. Code of conduct All personnel are expected to act with respect, integrity, accountability and transparency; pr",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
     {
       "id": "61a5382cdd277f93f2",
       "title": "Monitoring, Evaluation and Learning (MEL) Framework Development",
