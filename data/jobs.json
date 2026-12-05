@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05T07:24:05.440023+00:00",
+  "updated_at": "2026-12-05T13:15:12.080786+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -21,18 +21,6 @@
       "country": "Ukraine Organization: AVSI Foundation – ETS Closing date: 21 Dec 2026 ? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI",
       "closing_date": "21 Dec 2026 ? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI",
       "summary": "Country: Ukraine Organization: AVSI Foundation – ETS Closing date: 21 Dec 2026 ? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI. It supports the recovery of the agro-production sector in Odesa Oblast through better water management, value-chain development, vocational training",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
-    {
-      "id": "7b3d01e4bbfb1f2c64",
-      "title": "Syria - Program coordinator",
-      "url": "https://reliefweb.int/job/4241374/syria-program-coordinator",
-      "organization": "La Chaîne de l'Espoir Closing date: 18 Dec 2026 DESCRIPTION OF THE ORGANIZATION La Chaîne de l’Espoir (CDE) is a French non-profit organization founded in 1994",
-      "country": "Syrian Arab Republic Organization: La Chaîne de l'Espoir Closing date: 18 Dec 2026 DESCRIPTION OF THE ORGANIZATION La Chaîne de l’Espoir (CDE) is a French non-profit organization founded in 1994",
-      "closing_date": "18 Dec 2026 DESCRIPTION OF THE ORGANIZATION La Chaîne de l’Espoir (CDE) is a French non-profit organization founded in 1994",
-      "summary": "Country: Syrian Arab Republic Organization: La Chaîne de l'Espoir Closing date: 18 Dec 2026 DESCRIPTION OF THE ORGANIZATION La Chaîne de l’Espoir (CDE) is a French non-profit organization founded in 1994. Its mission is to ensure that every woman and child has access to the medical care they need, regardless of where they are born. Specialized in pediatric and cardiac surgery, CDE delivers surgical care to those who ",
       "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
