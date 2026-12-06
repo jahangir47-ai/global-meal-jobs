@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06T01:23:15.180155+00:00",
+  "updated_at": "2026-12-06T07:23:27.450161+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
-      "status": "unavailable",
-      "error": "no element found: line 1, column 0"
+      "status": "ok",
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -12,5 +12,18 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "id": "63993140b223f796d5",
+      "title": "Project Manager in Odessa",
+      "url": "https://reliefweb.int/job/4241447/project-manager-odessa",
+      "organization": "AVSI Foundation – ETS Closing date: 21 Dec 2026 ? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI",
+      "country": "Ukraine Organization: AVSI Foundation – ETS Closing date: 21 Dec 2026 ? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI",
+      "closing_date": "21 Dec 2026 ? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI",
+      "summary": "Country: Ukraine Organization: AVSI Foundation – ETS Closing date: 21 Dec 2026 ? ROOTS is a 36-month initiative funded by the Italian Development Cooperation and led by the Autonomous Region Friuli Venezia Giulia, in partnership with Odesa Oblast, Puglia Region and AVSI. It supports the recovery of the agro-production sector in Odesa Oblast through better water management, value-chain development, vocational training",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    }
+  ]
 }
