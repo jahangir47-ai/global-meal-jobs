@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T13:30:10.237564+00:00",
+  "updated_at": "2026-12-08T19:12:35.284989+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -12,5 +12,18 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "id": "fca9cb4d83fbf20080",
+      "title": "External Baseline Evaluation Consultancy: Water and Education for Marginalised Communities Advancement (WEMA) Project",
+      "url": "https://reliefweb.int/job/4241762/external-baseline-evaluation-consultancy-water-and-education-marginalised-communities-advancement-wema-project",
+      "organization": "Islamic Relief Kenya Closing date: 13 Dec 2026 Terms of Reference External Baseline Evaluation Consultancy ‘Water and Education for Marginalised Communities Advancement (WEMA) Project’ IRK/WEMA/CONSUL/001/12/2026-RE-ADVERT ISSUED ON: Tuesday, 8th December 2026 CLOSING DATE: Sunday, 13th December 2026 at 5:00 PM December, 2026 Project: Water and Education for Marginalised Communities Advancement (WEMA) Project Activity: External Base line evaluation for Water and Education for Marginalised Communities Advancement (WEMA) Project Location: Garissa County 1",
+      "country": "Kenya Organization: Islamic Relief Kenya Closing date: 13 Dec 2026 Terms of Reference External Baseline Evaluation Consultancy ‘Water and Education for Marginalised Communities Advancement (WEMA) Project’ IRK/WEMA/CONSUL/001/12/2026-RE-ADVERT ISSUED ON: Tuesday, 8th December 2026 CLOSING DATE: Sunday, 13th December 2026 at 5:00 PM December, 2026 Project: Water and Education for Marginalised Communities Advancement (WEMA) Project Activity: External Base line evaluation for Water and Education for Marginalised Communities Advancement (WEMA) Project Location: Garissa County 1",
+      "closing_date": "13 Dec 2026 Terms of Reference External Baseline Evaluation Consultancy ‘Water and Education for Marginalised Communities Advancement (WEMA) Project’ IRK/WEMA/CONSUL/001/12/2026-RE-ADVERT ISSUED ON: Tuesday, 8th December 2026 CLOSING DATE: Sunday, 13th December 2026 at 5:00 PM December, 2026 Project: Water and Education for Marginalised Communities Advancement (WEMA) Project Activity: External Base line evaluation for Water and Education for Marginalised Communities Advancement (WEMA) Project Location: Garissa County 1",
+      "summary": "Country: Kenya Organization: Islamic Relief Kenya Closing date: 13 Dec 2026 Terms of Reference External Baseline Evaluation Consultancy ‘Water and Education for Marginalised Communities Advancement (WEMA) Project’ IRK/WEMA/CONSUL/001/12/2026-RE-ADVERT ISSUED ON: Tuesday, 8th December 2026 CLOSING DATE: Sunday, 13th December 2026 at 5:00 PM December, 2026 Project: Water and Education for Marginalised Communities Advan",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    }
+  ]
 }
