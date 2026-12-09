@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T01:30:02.585457+00:00",
+  "updated_at": "2026-12-09T07:58:08.894485+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "name": "UN Careers",
@@ -13,6 +13,18 @@
     }
   ],
   "jobs": [
+    {
+      "id": "0cc9acd0353bb803a8",
+      "title": "24359 Associate Monitoring and Evaluation Officer (P)",
+      "url": "https://reliefweb.int/job/4241855/24359-associate-monitoring-and-evaluation-officer-p",
+      "organization": "International Organization for Migration Closing date: 22 Dec 2026 Under the overall supervision of the Chief of Mission from the Coordination Office for the South Pacific (COSP) and the direct supervision of the Programme Officer (Migration & Climate Change), and in close coordination with the Programme Support Unit (PSU) based in Suva, Fiji and relevant Units at Headquarters (HQs) and the Regional Office (RO), the Associate Monitoring and Evaluation Officer will be responsible for supporting all aspects of projects/programmes/strategy related to Monitoring and Evaluation (M&E), and related reporting requirements",
+      "country": "Tonga Organization: International Organization for Migration Closing date: 22 Dec 2026 Under the overall supervision of the Chief of Mission from the Coordination Office for the South Pacific (COSP) and the direct supervision of the Programme Officer (Migration & Climate Change), and in close coordination with the Programme Support Unit (PSU) based in Suva, Fiji and relevant Units at Headquarters (HQs) and the Regional Office (RO), the Associate Monitoring and Evaluation Officer will be responsible for supporting all aspects of projects/programmes/strategy related to Monitoring and Evaluation (M&E), and related reporting requirements",
+      "closing_date": "22 Dec 2026 Under the overall supervision of the Chief of Mission from the Coordination Office for the South Pacific (COSP) and the direct supervision of the Programme Officer (Migration & Climate Change), and in close coordination with the Programme Support Unit (PSU) based in Suva, Fiji and relevant Units at Headquarters (HQs) and the Regional Office (RO), the Associate Monitoring and Evaluation Officer will be responsible for supporting all aspects of projects/programmes/strategy related to Monitoring and Evaluation (M&E), and related reporting requirements",
+      "summary": "Country: Tonga Organization: International Organization for Migration Closing date: 22 Dec 2026 Under the overall supervision of the Chief of Mission from the Coordination Office for the South Pacific (COSP) and the direct supervision of the Programme Officer (Migration & Climate Change), and in close coordination with the Programme Support Unit (PSU) based in Suva, Fiji and relevant Units at Headquarters (HQs) and t",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
     {
       "id": "fca9cb4d83fbf20080",
       "title": "External Baseline Evaluation Consultancy: Water and Education for Marginalised Communities Advancement (WEMA) Project",
