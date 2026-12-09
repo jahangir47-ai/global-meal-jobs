@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T13:51:16.363292+00:00",
+  "updated_at": "2026-12-09T19:14:34.125290+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
-      "status": "unavailable",
-      "error": "no element found: line 1, column 0"
+      "status": "ok",
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -12,5 +12,18 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "id": "3f9550a0ad8fc7c632",
+      "title": "Group Savings and Loans, Business Planning and Income-Generating Activity Support Consultancy under the GROW Project, West Pokot County",
+      "url": "https://reliefweb.int/job/4241909/group-savings-and-loans-business-planning-and-income-generating-activity-support-consultancy-under-grow-project-west-pokot-county",
+      "organization": "European Committee for Agricultural Training Closing date: 29 Dec 2026 The full Request for Proposals (RFP) document is available at the following link: https://drive",
+      "country": "Kenya Organization: European Committee for Agricultural Training Closing date: 29 Dec 2026 The full Request for Proposals (RFP) document is available at the following link: https://drive",
+      "closing_date": "29 Dec 2026 The full Request for Proposals (RFP) document is available at the following link: https://drive",
+      "summary": "Country: Kenya Organization: European Committee for Agricultural Training Closing date: 29 Dec 2026 The full Request for Proposals (RFP) document is available at the following link: https://drive.google.com/drive/u/1/folders/1Hirf1Wp1ivR_824T8sbhpIZtKstoZsbB The Organisation CEFA (the European Committee for Training and Agriculture) is an Italian non-governmental organisation established in 1972 and active in 10 coun",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    }
+  ]
 }
