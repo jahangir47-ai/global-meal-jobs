@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T13:58:15.437631+00:00",
+  "updated_at": "2026-12-10T19:38:51.976955+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 4
+      "matches": 3
     },
     {
       "name": "UN Careers",
@@ -13,18 +13,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "41afa619e570fedbcb",
-      "title": "Country MEAL Specialist",
-      "url": "https://reliefweb.int/job/4242140/country-meal-specialist",
-      "organization": "Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs",
-      "country": "Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs",
-      "closing_date": "28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs",
-      "summary": "Country: Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs. Reporting to the Regional MEAL Manager, the postholder provides technical leadership for the design and execution of the country’s Monitoring, Evaluation, Accounta",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
     {
       "id": "964e69969e84c6d5d2",
       "title": "MEAL Officer",
