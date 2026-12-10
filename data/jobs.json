@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T08:06:54.645011+00:00",
+  "updated_at": "2026-12-10T13:58:15.437631+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 1
+      "matches": 4
     },
     {
       "name": "UN Careers",
@@ -14,13 +14,49 @@
   ],
   "jobs": [
     {
-      "id": "3f9550a0ad8fc7c632",
-      "title": "Group Savings and Loans, Business Planning and Income-Generating Activity Support Consultancy under the GROW Project, West Pokot County",
-      "url": "https://reliefweb.int/job/4241909/group-savings-and-loans-business-planning-and-income-generating-activity-support-consultancy-under-grow-project-west-pokot-county",
-      "organization": "European Committee for Agricultural Training Closing date: 29 Dec 2026 The full Request for Proposals (RFP) document is available at the following link: https://drive",
-      "country": "Kenya Organization: European Committee for Agricultural Training Closing date: 29 Dec 2026 The full Request for Proposals (RFP) document is available at the following link: https://drive",
-      "closing_date": "29 Dec 2026 The full Request for Proposals (RFP) document is available at the following link: https://drive",
-      "summary": "Country: Kenya Organization: European Committee for Agricultural Training Closing date: 29 Dec 2026 The full Request for Proposals (RFP) document is available at the following link: https://drive.google.com/drive/u/1/folders/1Hirf1Wp1ivR_824T8sbhpIZtKstoZsbB The Organisation CEFA (the European Committee for Training and Agriculture) is an Italian non-governmental organisation established in 1972 and active in 10 coun",
+      "id": "41afa619e570fedbcb",
+      "title": "Country MEAL Specialist",
+      "url": "https://reliefweb.int/job/4242140/country-meal-specialist",
+      "organization": "Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs",
+      "country": "Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs",
+      "closing_date": "28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs",
+      "summary": "Country: Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a Country MEAL Specialist to drive evidence-based decision-making, continuous improvement, and impact measurement across FEED programs. Reporting to the Regional MEAL Manager, the postholder provides technical leadership for the design and execution of the country’s Monitoring, Evaluation, Accounta",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "964e69969e84c6d5d2",
+      "title": "MEAL Officer",
+      "url": "https://reliefweb.int/job/4242141/meal-officer",
+      "organization": "Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a MEAL Officer to support evidence-based decision-making, continuous improvement, and impact measurement across FEED programs at the area and field level",
+      "country": "Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a MEAL Officer to support evidence-based decision-making, continuous improvement, and impact measurement across FEED programs at the area and field level",
+      "closing_date": "28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a MEAL Officer to support evidence-based decision-making, continuous improvement, and impact measurement across FEED programs at the area and field level",
+      "summary": "Country: Kenya Organization: Feed the Children Closing date: 28 Dec 2026 Job Summary: Feed the Children (FEED) is hiring a MEAL Officer to support evidence-based decision-making, continuous improvement, and impact measurement across FEED programs at the area and field level. Reporting directly to the Country MEAL Manager, the postholder supports the day-to-day implementation of the country’s Monitoring, Evaluation, A",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "7b0fd58411f5301b64",
+      "title": "Senior Advisor MEAL (Community-Based Data Collection Systems and Tools)",
+      "url": "https://reliefweb.int/job/4242180/senior-advisor-meal-community-based-data-collection-systems-and-tools",
+      "organization": "Norwegian People's Aid Closing date: 4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to help ensure that the needs and priorities of affected communities inform humanitarian and development programmes",
+      "country": "Norway Organization: Norwegian People's Aid Closing date: 4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to help ensure that the needs and priorities of affected communities inform humanitarian and development programmes",
+      "closing_date": "4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to help ensure that the needs and priorities of affected communities inform humanitarian and development programmes",
+      "summary": "Country: Norway Organization: Norwegian People's Aid Closing date: 4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to help ensure that the needs and priorities of affected communities inform humanitarian and development programmes. In this role, you will provide expert advice, strengthen community-based research and data collection stan",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "fb02240b310aec7f24",
+      "title": "Senior Advisor MEAL (Global Results Management)",
+      "url": "https://reliefweb.int/job/4242179/senior-advisor-meal-global-results-management",
+      "organization": "Norwegian People's Aid Closing date: 4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to ensure knowledge-based programming, and strengthen how the organisation measures results and uses evidence to improve its humanitarian and development programmes",
+      "country": "Norway Organization: Norwegian People's Aid Closing date: 4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to ensure knowledge-based programming, and strengthen how the organisation measures results and uses evidence to improve its humanitarian and development programmes",
+      "closing_date": "4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to ensure knowledge-based programming, and strengthen how the organisation measures results and uses evidence to improve its humanitarian and development programmes",
+      "summary": "Country: Norway Organization: Norwegian People's Aid Closing date: 4 Jan 2027 Norwegian People’s Aid (NPA) is seeking a Senior Advisor in Monitoring, Evaluation, Accountability and Learning (MEAL) to ensure knowledge-based programming, and strengthen how the organisation measures results and uses evidence to improve its humanitarian and development programmes. Based in Oslo, you will help shape NPA’s global MEAL fram",
       "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
