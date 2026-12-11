@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T07:59:18.026890+00:00",
+  "updated_at": "2026-12-11T13:51:45.304066+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
-      "status": "ok",
-      "matches": 1
+      "status": "unavailable",
+      "error": "no element found: line 1, column 0"
     },
     {
       "name": "UN Careers",
@@ -12,18 +12,5 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": [
-    {
-      "id": "a8a769b0aeb9efa16c",
-      "title": "Culture Planning, Monitoring, Evaluation and Learning (PMEL) Adviser",
-      "url": "https://reliefweb.int/job/4242325/culture-planning-monitoring-evaluation-and-learning-pmel-adviser",
-      "organization": "Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947",
-      "country": "Fiji Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947",
-      "closing_date": "31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947",
-      "summary": "Country: Fiji Organization: Pacific Community Closing date: 31 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation work",
-      "category": "Monitoring & Evaluation",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    }
-  ]
+  "jobs": []
 }
