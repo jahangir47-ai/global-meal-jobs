@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15T13:51:53.679850+00:00",
+  "updated_at": "2026-12-15T19:36:06.603600+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "name": "UN Careers",
@@ -12,18 +12,5 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": [
-    {
-      "id": "5f3ab08be3d460ee74",
-      "title": "Team Leader – Planning, Monitoring, Evaluation and Learning (PMEL)",
-      "url": "https://reliefweb.int/job/4242726/team-leader-planning-monitoring-evaluation-and-learning-pmel",
-      "organization": "Pacific Community Closing date: 17 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947",
-      "country": "Fiji Organization: Pacific Community Closing date: 17 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947",
-      "closing_date": "17 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947",
-      "summary": "Country: Fiji Organization: Pacific Community Closing date: 17 Jan 2027 Description The Pacific Community (SPC) is the principal scientific and technical organisation in the Pacific region, supporting development since 1947. We are an international development organisation owned and governed by our 27 country and territory members. In pursuit of sustainable development to benefit Pacific people, our organisation work",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    }
-  ]
+  "jobs": []
 }
