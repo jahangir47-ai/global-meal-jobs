@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T07:07:31.381840+00:00",
+  "updated_at": "2026-12-17T12:59:35.106227+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -14,25 +14,13 @@
   ],
   "jobs": [
     {
-      "id": "fce39e2fd0cbdeaa33",
-      "title": "Deputy Director of Programs",
-      "url": "https://reliefweb.int/job/4243104/deputy-director-programs",
-      "organization": "International Rescue Committee Closing date: 16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
-      "country": "Myanmar Organization: International Rescue Committee Closing date: 16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
-      "closing_date": "16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
-      "summary": "Country: Myanmar Organization: International Rescue Committee Closing date: 16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
-    {
-      "id": "861717b5d58b35cac7",
-      "title": "Monitoring, Evidence, Accountability & Learning Manager Syria",
-      "url": "https://reliefweb.int/job/4243173/monitoring-evidence-accountability-learning-manager-syria",
-      "organization": "Norwegian Refugee Council Closing date: 7 Jan 2027 Background In 2026, an estimated 15",
-      "country": "Syrian Arab Republic Organization: Norwegian Refugee Council Closing date: 7 Jan 2027 Background In 2026, an estimated 15",
-      "closing_date": "7 Jan 2027 Background In 2026, an estimated 15",
-      "summary": "Country: Syrian Arab Republic Organization: Norwegian Refugee Council Closing date: 7 Jan 2027 Background In 2026, an estimated 15.6 million people in Syria, more than 61% of the population, continue to need humanitarian assistance, nearly 46% of whom are children. The fall of the former government in December 2024 raised hopes for the country’s future and for people affected by the crisis. However, insecurity, econo",
+      "id": "31de7ff4efeb4b1805",
+      "title": "Economy Recovery and Development (ERD) Coordinator",
+      "url": "https://reliefweb.int/job/4243235/economy-recovery-and-development-erd-coordinator",
+      "organization": "International Rescue Committee Closing date: 17 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
+      "country": "Sudan Organization: International Rescue Committee Closing date: 17 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
+      "closing_date": "17 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
+      "summary": "Country: Sudan Organization: International Rescue Committee Closing date: 17 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-go",
       "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
