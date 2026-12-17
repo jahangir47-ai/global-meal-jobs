@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T01:06:28.653355+00:00",
+  "updated_at": "2026-12-17T07:07:31.381840+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 1
+      "matches": 2
     },
     {
       "name": "UN Careers",
@@ -21,6 +21,18 @@
       "country": "Myanmar Organization: International Rescue Committee Closing date: 16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
       "closing_date": "16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
       "summary": "Country: Myanmar Organization: International Rescue Committee Closing date: 16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "861717b5d58b35cac7",
+      "title": "Monitoring, Evidence, Accountability & Learning Manager Syria",
+      "url": "https://reliefweb.int/job/4243173/monitoring-evidence-accountability-learning-manager-syria",
+      "organization": "Norwegian Refugee Council Closing date: 7 Jan 2027 Background In 2026, an estimated 15",
+      "country": "Syrian Arab Republic Organization: Norwegian Refugee Council Closing date: 7 Jan 2027 Background In 2026, an estimated 15",
+      "closing_date": "7 Jan 2027 Background In 2026, an estimated 15",
+      "summary": "Country: Syrian Arab Republic Organization: Norwegian Refugee Council Closing date: 7 Jan 2027 Background In 2026, an estimated 15.6 million people in Syria, more than 61% of the population, continue to need humanitarian assistance, nearly 46% of whom are children. The fall of the former government in December 2024 raised hopes for the country’s future and for people affected by the crisis. However, insecurity, econo",
       "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
