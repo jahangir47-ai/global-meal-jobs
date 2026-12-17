@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T12:59:35.106227+00:00",
+  "updated_at": "2026-12-17T18:53:20.329539+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "name": "UN Careers",
@@ -12,18 +12,5 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": [
-    {
-      "id": "31de7ff4efeb4b1805",
-      "title": "Economy Recovery and Development (ERD) Coordinator",
-      "url": "https://reliefweb.int/job/4243235/economy-recovery-and-development-erd-coordinator",
-      "organization": "International Rescue Committee Closing date: 17 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
-      "country": "Sudan Organization: International Rescue Committee Closing date: 17 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
-      "closing_date": "17 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
-      "summary": "Country: Sudan Organization: International Rescue Committee Closing date: 17 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-go",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    }
-  ]
+  "jobs": []
 }
