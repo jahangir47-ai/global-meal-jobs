@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-16T18:53:27.907948+00:00",
+  "updated_at": "2026-12-17T01:06:28.653355+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
-      "status": "unavailable",
-      "error": "no element found: line 1, column 0"
+      "status": "ok",
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -12,5 +12,18 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "id": "fce39e2fd0cbdeaa33",
+      "title": "Deputy Director of Programs",
+      "url": "https://reliefweb.int/job/4243104/deputy-director-programs",
+      "organization": "International Rescue Committee Closing date: 16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
+      "country": "Myanmar Organization: International Rescue Committee Closing date: 16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
+      "closing_date": "16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
+      "summary": "Country: Myanmar Organization: International Rescue Committee Closing date: 16 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    }
+  ]
 }
