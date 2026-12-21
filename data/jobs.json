@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:10:51.163793+00:00",
+  "updated_at": "2026-12-21T18:57:11.752689+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
@@ -9,30 +9,30 @@
     {
       "name": "UN Careers",
       "status": "unavailable",
-      "error": "HTTP Error 503: Service Unavailable"
+      "error": "syntax error: line 1, column 0"
     }
   ],
   "jobs": [
     {
-      "id": "21acf630663221a210",
-      "title": "Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator - Damascus",
-      "url": "https://reliefweb.int/job/4243803/measurement-evaluation-technology-accountability-learning-metal-unit-coordinator-damascus",
-      "organization": "International Rescue Committee Closing date: 27 Dec 2026 International Rescue Committee Syria Country Program Job Description Job Title: Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator Grade: 6B Department: METAL / Program Quality Location: Damascus Background/IRC Summary: The International Rescue Committee (IRC) has operated in Syria since 2012, delivering protection, health, economic recovery, early childhood development and other services across multiple governorates",
-      "country": "Syrian Arab Republic Organization: International Rescue Committee Closing date: 27 Dec 2026 International Rescue Committee Syria Country Program Job Description Job Title: Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator Grade: 6B Department: METAL / Program Quality Location: Damascus Background/IRC Summary: The International Rescue Committee (IRC) has operated in Syria since 2012, delivering protection, health, economic recovery, early childhood development and other services across multiple governorates",
-      "closing_date": "27 Dec 2026 International Rescue Committee Syria Country Program Job Description Job Title: Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator Grade: 6B Department: METAL / Program Quality Location: Damascus Background/IRC Summary: The International Rescue Committee (IRC) has operated in Syria since 2012, delivering protection, health, economic recovery, early childhood development and other services across multiple governorates",
-      "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 27 Dec 2026 International Rescue Committee Syria Country Program Job Description Job Title: Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator Grade: 6B Department: METAL / Program Quality Location: Damascus Background/IRC Summary: The International Rescue Committee (IRC) has operated in Syria",
+      "id": "e5807aae78ac657ef1",
+      "title": "Deputy Director of Operations for Programme and Development – (Geneva, Switzerland) – Re-advertisement",
+      "url": "https://reliefweb.int/job/4243830/deputy-director-operations-programme-and-development-geneva-switzerland-re-advertisement",
+      "organization": "Geneva Call Closing date: 10 Jan 2027 Department: Operations Duty Station: Geneva Contract Type: Full-time (100%) Direct report: Director of Operations Grade: Head of *Candidates who have previously applied for this position do not need to reapply, as their application is already under consideration* Mission Geneva Call is a neutral and impartial non-governmental organisation dedicated to promoting respect by Armed Groups and De Facto and/or Provisional Authorities (AGDAs) for international humanitarian norms in armed conflict and other situations of violence, in particular those related to the protection of civilians",
+      "country": "Switzerland Organization: Geneva Call Closing date: 10 Jan 2027 Department: Operations Duty Station: Geneva Contract Type: Full-time (100%) Direct report: Director of Operations Grade: Head of *Candidates who have previously applied for this position do not need to reapply, as their application is already under consideration* Mission Geneva Call is a neutral and impartial non-governmental organisation dedicated to promoting respect by Armed Groups and De Facto and/or Provisional Authorities (AGDAs) for international humanitarian norms in armed conflict and other situations of violence, in particular those related to the protection of civilians",
+      "closing_date": "10 Jan 2027 Department: Operations Duty Station: Geneva Contract Type: Full-time (100%) Direct report: Director of Operations Grade: Head of *Candidates who have previously applied for this position do not need to reapply, as their application is already under consideration* Mission Geneva Call is a neutral and impartial non-governmental organisation dedicated to promoting respect by Armed Groups and De Facto and/or Provisional Authorities (AGDAs) for international humanitarian norms in armed conflict and other situations of violence, in particular those related to the protection of civilians",
+      "summary": "Country: Switzerland Organization: Geneva Call Closing date: 10 Jan 2027 Department: Operations Duty Station: Geneva Contract Type: Full-time (100%) Direct report: Director of Operations Grade: Head of *Candidates who have previously applied for this position do not need to reapply, as their application is already under consideration* Mission Geneva Call is a neutral and impartial non-governmental organisation dedica",
       "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
     },
     {
-      "id": "39e3aaa8234a7a9bb3",
-      "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant",
-      "url": "https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant",
-      "organization": "CTG (Committed To Good) Closing date: 3 Dec 2027 Overview of position Our client has established partnership agreements with the Government of Germany under the Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH) , the Government of the Netherlands through the PROSPECTS Partnership , and the Grundfos Foundation under the Inclusive Learning Opportunities for Refugees and Internally Displaced People in Benishangul-Gumuz, Ethiopia initiative",
-      "country": "Ethiopia Organization: CTG (Committed To Good) Closing date: 3 Dec 2027 Overview of position Our client has established partnership agreements with the Government of Germany under the Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH) , the Government of the Netherlands through the PROSPECTS Partnership , and the Grundfos Foundation under the Inclusive Learning Opportunities for Refugees and Internally Displaced People in Benishangul-Gumuz, Ethiopia initiative",
-      "closing_date": "3 Dec 2027 Overview of position Our client has established partnership agreements with the Government of Germany under the Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH) , the Government of the Netherlands through the PROSPECTS Partnership , and the Grundfos Foundation under the Inclusive Learning Opportunities for Refugees and Internally Displaced People in Benishangul-Gumuz, Ethiopia initiative",
-      "summary": "Country: Ethiopia Organization: CTG (Committed To Good) Closing date: 3 Dec 2027 Overview of position Our client has established partnership agreements with the Government of Germany under the Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH) , the Government of the Netherlands through the PROSPECTS Partnership , and the Grundfos Foundation under the Inclusive Learning Opportunit",
+      "id": "dac7d712189baddcc6",
+      "title": "MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning)",
+      "url": "https://reliefweb.int/job/4243821/meal-assistant-monitoring-evaluation-accountability-and-learning",
+      "organization": "Save the Children Closing date: 4 Jan 2027 EXTERNAL ANNOUNCEMENT TITLE: MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) Contract Type: National TEAM/PROGRAMME: MEAL, SPQI (Strategy, Programme Quality and Impact) LOCATION: Bangkok CONTRACT LENGTH: 1 Year ROLE PURPOSE: The Youth Employability Project Assistant will provide essential support to the Youth Employability Project Officer and Bangkok Program Coordinator in the implementation, coordination, and monitoring of youth employability initiatives",
+      "country": "Thailand Organization: Save the Children Closing date: 4 Jan 2027 EXTERNAL ANNOUNCEMENT TITLE: MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) Contract Type: National TEAM/PROGRAMME: MEAL, SPQI (Strategy, Programme Quality and Impact) LOCATION: Bangkok CONTRACT LENGTH: 1 Year ROLE PURPOSE: The Youth Employability Project Assistant will provide essential support to the Youth Employability Project Officer and Bangkok Program Coordinator in the implementation, coordination, and monitoring of youth employability initiatives",
+      "closing_date": "4 Jan 2027 EXTERNAL ANNOUNCEMENT TITLE: MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) Contract Type: National TEAM/PROGRAMME: MEAL, SPQI (Strategy, Programme Quality and Impact) LOCATION: Bangkok CONTRACT LENGTH: 1 Year ROLE PURPOSE: The Youth Employability Project Assistant will provide essential support to the Youth Employability Project Officer and Bangkok Program Coordinator in the implementation, coordination, and monitoring of youth employability initiatives",
+      "summary": "Country: Thailand Organization: Save the Children Closing date: 4 Jan 2027 EXTERNAL ANNOUNCEMENT TITLE: MEAL Assistant (Monitoring, Evaluation, Accountability, and Learning) Contract Type: National TEAM/PROGRAMME: MEAL, SPQI (Strategy, Programme Quality and Impact) LOCATION: Bangkok CONTRACT LENGTH: 1 Year ROLE PURPOSE: The Youth Employability Project Assistant will provide essential support to the Youth Employabilit",
       "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
