@@ -1,16 +1,41 @@
 {
-  "updated_at": "2026-12-21T07:32:26.096391+00:00",
+  "updated_at": "2026-12-21T13:10:51.163793+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 0
+      "matches": 2
     },
     {
       "name": "UN Careers",
       "status": "unavailable",
-      "error": "syntax error: line 1, column 0"
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "id": "21acf630663221a210",
+      "title": "Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator - Damascus",
+      "url": "https://reliefweb.int/job/4243803/measurement-evaluation-technology-accountability-learning-metal-unit-coordinator-damascus",
+      "organization": "International Rescue Committee Closing date: 27 Dec 2026 International Rescue Committee Syria Country Program Job Description Job Title: Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator Grade: 6B Department: METAL / Program Quality Location: Damascus Background/IRC Summary: The International Rescue Committee (IRC) has operated in Syria since 2012, delivering protection, health, economic recovery, early childhood development and other services across multiple governorates",
+      "country": "Syrian Arab Republic Organization: International Rescue Committee Closing date: 27 Dec 2026 International Rescue Committee Syria Country Program Job Description Job Title: Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator Grade: 6B Department: METAL / Program Quality Location: Damascus Background/IRC Summary: The International Rescue Committee (IRC) has operated in Syria since 2012, delivering protection, health, economic recovery, early childhood development and other services across multiple governorates",
+      "closing_date": "27 Dec 2026 International Rescue Committee Syria Country Program Job Description Job Title: Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator Grade: 6B Department: METAL / Program Quality Location: Damascus Background/IRC Summary: The International Rescue Committee (IRC) has operated in Syria since 2012, delivering protection, health, economic recovery, early childhood development and other services across multiple governorates",
+      "summary": "Country: Syrian Arab Republic Organization: International Rescue Committee Closing date: 27 Dec 2026 International Rescue Committee Syria Country Program Job Description Job Title: Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator Grade: 6B Department: METAL / Program Quality Location: Damascus Background/IRC Summary: The International Rescue Committee (IRC) has operated in Syria",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "39e3aaa8234a7a9bb3",
+      "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant",
+      "url": "https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant",
+      "organization": "CTG (Committed To Good) Closing date: 3 Dec 2027 Overview of position Our client has established partnership agreements with the Government of Germany under the Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH) , the Government of the Netherlands through the PROSPECTS Partnership , and the Grundfos Foundation under the Inclusive Learning Opportunities for Refugees and Internally Displaced People in Benishangul-Gumuz, Ethiopia initiative",
+      "country": "Ethiopia Organization: CTG (Committed To Good) Closing date: 3 Dec 2027 Overview of position Our client has established partnership agreements with the Government of Germany under the Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH) , the Government of the Netherlands through the PROSPECTS Partnership , and the Grundfos Foundation under the Inclusive Learning Opportunities for Refugees and Internally Displaced People in Benishangul-Gumuz, Ethiopia initiative",
+      "closing_date": "3 Dec 2027 Overview of position Our client has established partnership agreements with the Government of Germany under the Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH) , the Government of the Netherlands through the PROSPECTS Partnership , and the Grundfos Foundation under the Inclusive Learning Opportunities for Refugees and Internally Displaced People in Benishangul-Gumuz, Ethiopia initiative",
+      "summary": "Country: Ethiopia Organization: CTG (Committed To Good) Closing date: 3 Dec 2027 Overview of position Our client has established partnership agreements with the Government of Germany under the Regional WASH Programme for Refugees, IDPs and Host Communities in East Africa (R-WASH) , the Government of the Netherlands through the PROSPECTS Partnership , and the Grundfos Foundation under the Inclusive Learning Opportunit",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    }
+  ]
 }
