@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T01:13:13.448426+00:00",
+  "updated_at": "2026-12-23T07:15:56.504105+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -22,18 +22,6 @@
       "closing_date": "22 Mar 2027 Position Summary The Monitoring and Evaluation Specialist will manage technical project tasks in monitoring and evaluation of the PACEJ and PDCH activities",
       "summary": "Country: Burundi Organization: CORUS International Closing date: 22 Mar 2027 Position Summary The Monitoring and Evaluation Specialist will manage technical project tasks in monitoring and evaluation of the PACEJ and PDCH activities. The Monitoring and Evaluation Specialist will provide day-to-day technical support, ensuring activities are delivered on time and within scope, and aligned with the project’s deliverable",
       "category": "Monitoring & Evaluation",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
-    {
-      "id": "bb925d8502b5359709",
-      "title": "Project Manager-Colombia and Venezuela",
-      "url": "https://reliefweb.int/job/4244077/project-manager-colombia-and-venezuela",
-      "organization": "HelpAge International Closing date: 8 Jan 2027 Location: Home-based, with travel",
-      "country": "",
-      "closing_date": "8 Jan 2027 Location: Home-based, with travel",
-      "summary": "Organization: HelpAge International Closing date: 8 Jan 2027 Location: Home-based, with travel. Candidates based in Latin America, preferably Colombia. Applicants must be residents and possess the rightto work in the country where they are based. Department: Programme Support Reports to (Line Manager): Partnership Manager-Humanitarian and Social Protection (Africa and LAC Region) Grade and salary: Grade D Gross Annua",
-      "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
     }
