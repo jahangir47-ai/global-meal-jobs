@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T07:15:56.504105+00:00",
+  "updated_at": "2026-12-23T13:06:57.137300+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 1
+      "matches": 0
     },
     {
       "name": "UN Careers",
@@ -12,18 +12,5 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": [
-    {
-      "id": "074b2f173cffd01ab4",
-      "title": "Monitoring and Evaluation Specialist",
-      "url": "https://reliefweb.int/job/4244127/monitoring-and-evaluation-specialist",
-      "organization": "CORUS International Closing date: 22 Mar 2027 Position Summary The Monitoring and Evaluation Specialist will manage technical project tasks in monitoring and evaluation of the PACEJ and PDCH activities",
-      "country": "Burundi Organization: CORUS International Closing date: 22 Mar 2027 Position Summary The Monitoring and Evaluation Specialist will manage technical project tasks in monitoring and evaluation of the PACEJ and PDCH activities",
-      "closing_date": "22 Mar 2027 Position Summary The Monitoring and Evaluation Specialist will manage technical project tasks in monitoring and evaluation of the PACEJ and PDCH activities",
-      "summary": "Country: Burundi Organization: CORUS International Closing date: 22 Mar 2027 Position Summary The Monitoring and Evaluation Specialist will manage technical project tasks in monitoring and evaluation of the PACEJ and PDCH activities. The Monitoring and Evaluation Specialist will provide day-to-day technical support, ensuring activities are delivered on time and within scope, and aligned with the project’s deliverable",
-      "category": "Monitoring & Evaluation",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    }
-  ]
+  "jobs": []
 }
