@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24T13:05:38.559924+00:00",
+  "updated_at": "2026-12-24T18:56:09.252228+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
-      "status": "ok",
-      "matches": 3
+      "status": "unavailable",
+      "error": "no element found: line 1, column 0"
     },
     {
       "name": "UN Careers",
@@ -12,42 +12,5 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": [
-    {
-      "id": "d193163c6b5e6daae3",
-      "title": "MEAL ASSISTANT_GARISSA",
-      "url": "https://reliefweb.int/job/4244376/meal-assistantgarissa",
-      "organization": "Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Garissa- Kenya (with frequent travel to Dadaab and other project field locations)",
-      "country": "Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Garissa- Kenya (with frequent travel to Dadaab and other project field locations)",
-      "closing_date": "31 Dec 2026 Department : MEAL UNIT Duty station: Garissa- Kenya (with frequent travel to Dadaab and other project field locations)",
-      "summary": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Garissa- Kenya (with frequent travel to Dadaab and other project field locations). Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
-    {
-      "id": "812dd0db8477567e0b",
-      "title": "MEAL Intern_Nairobi",
-      "url": "https://reliefweb.int/job/4244378/meal-internnairobi",
-      "organization": "Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Nairobi Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate",
-      "country": "Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Nairobi Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate",
-      "closing_date": "31 Dec 2026 Department : MEAL UNIT Duty station: Nairobi Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate",
-      "summary": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL UNIT Duty station: Nairobi Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and operations acro",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
-    {
-      "id": "4a10e1a5253be3cc15",
-      "title": "MEAL Monitor- Maralal, Samburu County",
-      "url": "https://reliefweb.int/job/4244377/meal-monitor-maralal-samburu-county",
-      "organization": "Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL Unit Duty station: Maralal-Samburu County Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate",
-      "country": "Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL Unit Duty station: Maralal-Samburu County Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate",
-      "closing_date": "31 Dec 2026 Department : MEAL Unit Duty station: Maralal-Samburu County Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate",
-      "summary": "Country: Kenya Organization: Agency for Technical Cooperation and Development Closing date: 31 Dec 2026 Department : MEAL Unit Duty station: Maralal-Samburu County Contract Type: Fixed About ACTED ACTED is an international NGO established in Paris in 1993, with a triple humanitarian, development and humanitarian mandate. Registered in Kenya since 2004, Acted has a national office in Nairobi with partners, staff, and ",
-      "category": "Accountability",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    }
-  ]
+  "jobs": []
 }
