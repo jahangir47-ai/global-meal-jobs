@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T07:16:06.998388+00:00",
+  "updated_at": "2026-12-30T13:03:27.367618+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
-      "status": "unavailable",
-      "error": "no element found: line 1, column 0"
+      "status": "ok",
+      "matches": 2
     },
     {
       "name": "UN Careers",
@@ -12,5 +12,30 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "id": "8a3fe0dc476f241c7a",
+      "title": "Accountability Assistant",
+      "url": "https://reliefweb.int/job/4244775/accountability-assistant",
+      "organization": "Hand in Hand for Aid and Development Closing date: 9 Jan 2027 Vacancy Ref: HIHFAD-2027-03 Job Title: Accountability Assistant Department: MEAL Direct report to: Field MEAL Coordinator Job Location: Deir_ez_Zor Average Monthly Working Hours: Full time Closing date: 09 January 2027 About Hand in Hand for Aid and Development (HIHFAD) Hand in Hand for Aid and Development (HIHFAD) was established in 2011 by a group of Syrian expatriates in the United Kingdom, in response to the escalating humanitarian crisis in Syria and the growing needs of vulnerable communities and displaced families",
+      "country": "Syrian Arab Republic Organization: Hand in Hand for Aid and Development Closing date: 9 Jan 2027 Vacancy Ref: HIHFAD-2027-03 Job Title: Accountability Assistant Department: MEAL Direct report to: Field MEAL Coordinator Job Location: Deir_ez_Zor Average Monthly Working Hours: Full time Closing date: 09 January 2027 About Hand in Hand for Aid and Development (HIHFAD) Hand in Hand for Aid and Development (HIHFAD) was established in 2011 by a group of Syrian expatriates in the United Kingdom, in response to the escalating humanitarian crisis in Syria and the growing needs of vulnerable communities and displaced families",
+      "closing_date": "9 Jan 2027 Vacancy Ref: HIHFAD-2027-03 Job Title: Accountability Assistant Department: MEAL Direct report to: Field MEAL Coordinator Job Location: Deir_ez_Zor Average Monthly Working Hours: Full time Closing date: 09 January 2027 About Hand in Hand for Aid and Development (HIHFAD) Hand in Hand for Aid and Development (HIHFAD) was established in 2011 by a group of Syrian expatriates in the United Kingdom, in response to the escalating humanitarian crisis in Syria and the growing needs of vulnerable communities and displaced families",
+      "summary": "Country: Syrian Arab Republic Organization: Hand in Hand for Aid and Development Closing date: 9 Jan 2027 Vacancy Ref: HIHFAD-2027-03 Job Title: Accountability Assistant Department: MEAL Direct report to: Field MEAL Coordinator Job Location: Deir_ez_Zor Average Monthly Working Hours: Full time Closing date: 09 January 2027 About Hand in Hand for Aid and Development (HIHFAD) Hand in Hand for Aid and Development (HIHFA",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    },
+    {
+      "id": "d527e60c24f808a45b",
+      "title": "Field MEAL Officer",
+      "url": "https://reliefweb.int/job/4244773/field-meal-officer",
+      "organization": "Hand in Hand for Aid and Development Closing date: 9 Jan 2027 Vacancy Ref: HIHFAD-2027-04 Job Title: Field MEAL Officer Department: MEAL Direct report to: Field MEAL Coordinator Job Location: Deir_ez_Zor Average Monthly Working Hours: Full time Closing date: 09 January 2027 About Hand in Hand for Aid and Development (HIHFAD) Hand in Hand for Aid and Development (HIHFAD) was established in 2011 by a group of Syrian expatriates in the United Kingdom, in response to the escalating humanitarian crisis in Syria and the growing needs of vulnerable communities and displaced families",
+      "country": "Syrian Arab Republic Organization: Hand in Hand for Aid and Development Closing date: 9 Jan 2027 Vacancy Ref: HIHFAD-2027-04 Job Title: Field MEAL Officer Department: MEAL Direct report to: Field MEAL Coordinator Job Location: Deir_ez_Zor Average Monthly Working Hours: Full time Closing date: 09 January 2027 About Hand in Hand for Aid and Development (HIHFAD) Hand in Hand for Aid and Development (HIHFAD) was established in 2011 by a group of Syrian expatriates in the United Kingdom, in response to the escalating humanitarian crisis in Syria and the growing needs of vulnerable communities and displaced families",
+      "closing_date": "9 Jan 2027 Vacancy Ref: HIHFAD-2027-04 Job Title: Field MEAL Officer Department: MEAL Direct report to: Field MEAL Coordinator Job Location: Deir_ez_Zor Average Monthly Working Hours: Full time Closing date: 09 January 2027 About Hand in Hand for Aid and Development (HIHFAD) Hand in Hand for Aid and Development (HIHFAD) was established in 2011 by a group of Syrian expatriates in the United Kingdom, in response to the escalating humanitarian crisis in Syria and the growing needs of vulnerable communities and displaced families",
+      "summary": "Country: Syrian Arab Republic Organization: Hand in Hand for Aid and Development Closing date: 9 Jan 2027 Vacancy Ref: HIHFAD-2027-04 Job Title: Field MEAL Officer Department: MEAL Direct report to: Field MEAL Coordinator Job Location: Deir_ez_Zor Average Monthly Working Hours: Full time Closing date: 09 January 2027 About Hand in Hand for Aid and Development (HIHFAD) Hand in Hand for Aid and Development (HIHFAD) was",
+      "category": "Accountability",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    }
+  ]
 }
