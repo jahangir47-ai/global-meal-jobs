@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T07:19:18.585089+00:00",
+  "updated_at": "2026-12-31T19:48:59.273982+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -14,26 +14,14 @@
   ],
   "jobs": [
     {
-      "id": "e44401474e49c4b8df",
-      "title": "Oficial Meal - Carúpano. Edo. Sucre.",
-      "url": "https://reliefweb.int/job/4244822/oficial-meal-carupano-edo-sucre",
-      "organization": "Danish Refugee Council Closing date: 11 Jan 2027 El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida",
-      "country": "Venezuela (Bolivarian Republic of) Organization: Danish Refugee Council Closing date: 11 Jan 2027 El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida",
-      "closing_date": "11 Jan 2027 El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida",
-      "summary": "Country: Venezuela (Bolivarian Republic of) Organization: Danish Refugee Council Closing date: 11 Jan 2027 El Consejo Dánes para refugiados es una de las ONG humanitarias líderes en el mundo, que trabaja en más de 40 países para brindar asistencia y protección adecuadas a refugiados, solicitantes de asilo, desplazados internos, retornados, personas en movimiento y población local vulnerable/comunidades de acogida. Ac",
+      "id": "55527769e63504990d",
+      "title": "إعلان فرصة تطوعية: مساعد/ة المتابعة والتقييم والمساءلة والتعلم (MEAL Assistant)",
+      "url": "https://reliefweb.int/job/4244866/alan-frst-ttwyt-msadt-almtabt-waltqyym-walmsalt-waltlm-meal-assistant",
+      "organization": "Mari Research and Development Closing date: 10 Jan 2027 المنظمة: ماري للبحوث والتنمية (MRD) المسمى: مساعد/ة المتابعة والتقييم والمساءلة والتعلم – MEAL Assistant نوع الفرصة: تطوع – دوام جزئي (50%) مدة التطوع: 6 أشهر أماكن التطوع: مكتب اللاذقية: متطوعان/متطوعتان (2)",
+      "country": "Syrian Arab Republic Organization: Mari Research and Development Closing date: 10 Jan 2027 المنظمة: ماري للبحوث والتنمية (MRD) المسمى: مساعد/ة المتابعة والتقييم والمساءلة والتعلم – MEAL Assistant نوع الفرصة: تطوع – دوام جزئي (50%) مدة التطوع: 6 أشهر أماكن التطوع: مكتب اللاذقية: متطوعان/متطوعتان (2)",
+      "closing_date": "10 Jan 2027 المنظمة: ماري للبحوث والتنمية (MRD) المسمى: مساعد/ة المتابعة والتقييم والمساءلة والتعلم – MEAL Assistant نوع الفرصة: تطوع – دوام جزئي (50%) مدة التطوع: 6 أشهر أماكن التطوع: مكتب اللاذقية: متطوعان/متطوعتان (2)",
+      "summary": "Country: Syrian Arab Republic Organization: Mari Research and Development Closing date: 10 Jan 2027 المنظمة: ماري للبحوث والتنمية (MRD) المسمى: مساعد/ة المتابعة والتقييم والمساءلة والتعلم – MEAL Assistant نوع الفرصة: تطوع – دوام جزئي (50%) مدة التطوع: 6 أشهر أماكن التطوع: مكتب اللاذقية: متطوعان/متطوعتان (2). مكتب دمشق: متطوعان/متطوعتان (2). مكتب دير الزور: متطوعان/متطوعتان (2). عدد الفرص المتاحة: 6 فرص تطوعية. نبذة ع",
       "category": "Monitoring & Evaluation",
-      "work_type": "",
-      "source": "ReliefWeb Jobs"
-    },
-    {
-      "id": "9e0305536cd313db53",
-      "title": "RMEAL Lead",
-      "url": "https://reliefweb.int/job/4244818/rmeal-lead",
-      "organization": "International Rescue Committee Closing date: 30 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
-      "country": "South Sudan Organization: International Rescue Committee Closing date: 30 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
-      "closing_date": "30 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster",
-      "summary": "Country: South Sudan Organization: International Rescue Committee Closing date: 30 Jan 2027 The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian ",
-      "category": "Accountability",
       "work_type": "",
       "source": "ReliefWeb Jobs"
     }
