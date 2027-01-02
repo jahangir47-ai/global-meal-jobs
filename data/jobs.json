@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T19:50:15.701841+00:00",
+  "updated_at": "2027-01-02T06:06:37.119635+00:00",
   "sources": [
     {
       "name": "ReliefWeb Jobs",
-      "status": "unavailable",
-      "error": "no element found: line 1, column 0"
+      "status": "ok",
+      "matches": 1
     },
     {
       "name": "UN Careers",
@@ -12,5 +12,18 @@
       "error": "syntax error: line 1, column 0"
     }
   ],
-  "jobs": []
+  "jobs": [
+    {
+      "id": "55527769e63504990d",
+      "title": "إعلان فرصة تطوعية: مساعد/ة المتابعة والتقييم والمساءلة والتعلم (MEAL Assistant)",
+      "url": "https://reliefweb.int/job/4244866/alan-frst-ttwyt-msadt-almtabt-waltqyym-walmsalt-waltlm-meal-assistant",
+      "organization": "Mari Research and Development Closing date: 10 Jan 2027 المنظمة: ماري للبحوث والتنمية (MRD) المسمى: مساعد/ة المتابعة والتقييم والمساءلة والتعلم – MEAL Assistant نوع الفرصة: تطوع – دوام جزئي (50%) مدة التطوع: 6 أشهر أماكن التطوع: مكتب اللاذقية: متطوعان/متطوعتان (2)",
+      "country": "Syrian Arab Republic Organization: Mari Research and Development Closing date: 10 Jan 2027 المنظمة: ماري للبحوث والتنمية (MRD) المسمى: مساعد/ة المتابعة والتقييم والمساءلة والتعلم – MEAL Assistant نوع الفرصة: تطوع – دوام جزئي (50%) مدة التطوع: 6 أشهر أماكن التطوع: مكتب اللاذقية: متطوعان/متطوعتان (2)",
+      "closing_date": "10 Jan 2027 المنظمة: ماري للبحوث والتنمية (MRD) المسمى: مساعد/ة المتابعة والتقييم والمساءلة والتعلم – MEAL Assistant نوع الفرصة: تطوع – دوام جزئي (50%) مدة التطوع: 6 أشهر أماكن التطوع: مكتب اللاذقية: متطوعان/متطوعتان (2)",
+      "summary": "Country: Syrian Arab Republic Organization: Mari Research and Development Closing date: 10 Jan 2027 المنظمة: ماري للبحوث والتنمية (MRD) المسمى: مساعد/ة المتابعة والتقييم والمساءلة والتعلم – MEAL Assistant نوع الفرصة: تطوع – دوام جزئي (50%) مدة التطوع: 6 أشهر أماكن التطوع: مكتب اللاذقية: متطوعان/متطوعتان (2). مكتب دمشق: متطوعان/متطوعتان (2). مكتب دير الزور: متطوعان/متطوعتان (2). عدد الفرص المتاحة: 6 فرص تطوعية. نبذة ع",
+      "category": "Monitoring & Evaluation",
+      "work_type": "",
+      "source": "ReliefWeb Jobs"
+    }
+  ]
 }
